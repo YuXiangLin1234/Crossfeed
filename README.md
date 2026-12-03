@@ -1,7 +1,8 @@
 <div align="center">
 
-# CROSSFEED: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data
+# Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.36734-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.36734)
 [![Crossfeed-Unison](https://img.shields.io/badge/Crossfeed--Unison-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/Evan-Lin/Crossfeed-Unison)
 [![Crossfeed-Audex-2B](https://img.shields.io/badge/Crossfeed--Audex--2B-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/Evan-Lin/Crossfeed-Audex-2B)
 
