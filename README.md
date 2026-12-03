@@ -9,12 +9,12 @@
 <!-- TODO: add the paper badge. -->
 
 <p>
-CROSSFEED is a post-training framework that turns a unified audio model's own capabilities into training supervision. The model synthesizes audio, speech and multi-speaker dialogues, improves its understanding with agreement-based answer verification and its judging with probability-based pseudo labels, and then uses the updated judge to build preference pairs for audio and speech generation. No external data or teacher model is used.
+Crossfeed is a post-training framework that turns a unified audio model's own capabilities into training supervision. The model synthesizes audio, speech and multi-speaker dialogues, improves its understanding with agreement-based answer verification and its judging with probability-based pseudo labels, and then uses the updated judge to build preference pairs for audio and speech generation. No external data or teacher model is used.
 </p>
 
 </div>
 
-This repository implements CROSSFEED for two unified audio models with different architectures:
+This repository implements Crossfeed for two unified audio models with different architectures:
 
 - **UNISON**: an LALM-conditioned diffusion model whose Qwen2.5-Omni-7B thinker understands and judges audio, and whose hidden states from multiple LALM layers condition the corresponding MM-DiT blocks to generate audio and speech
 - **Audex-2B**: a single autoregressive model that understands audio and generates audio and speech codec tokens
